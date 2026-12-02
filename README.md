@@ -230,7 +230,7 @@ Viva La Vida
             <h3>Laboratory 3</h3>
             <p>StudentGradeMan/StudentGradeMan.java</p>
             <br>
-            <a href="StudentGradeMan/StudentGradeMan.java.pdf" target="_blank" class="pdf-link">
+            <a href="StudentGradeMan.java.pdf" target="_blank" class="pdf-link">
                 View PDF
             </a>
         </div>
