@@ -1,124 +1,143 @@
-import java.util.Scanner;
- 
-    public class StudentGradeMan {
-    public static double getAverage(double gr1, double gr2, double gr3)
-    {
-        double ave=0;
-        ave = (gr1 + gr2 +gr3) / 3;
-        return ave;
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
     }
- 
-    public static String getRemarks(double ave)
-    {
-        if (ave >=60) {
-            return "Passed";
-        } else {
-            return "Failed";
+
+    body {
+        background: #0a0d0b;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    /* NAVIGATION */
+    nav {
+        display: flex;
+        gap: 25px;
+        padding: 20px 5%;
+        position: relative;
+        z-index: 10;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 17px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #5fbf8a;
+    }
+
+    /* HOME SECTION */
+    .home {
+        min-height: 550px;
+        padding: 100px 8%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero {
+        max-width: 700px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        color: #5fbf8a;
+        margin-bottom: 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #c4d0c9;
+    }
+
+    /* GENERAL SECTIONS */
+    section {
+        padding: 80px 8%;
+        text-align: center;
+    }
+
+    section h2 {
+        font-size: 35px;
+        color: #5fbf8a;
+        margin-bottom: 25px;
+    }
+
+    section p {
+        font-size: 18px;
+        line-height: 1.7;
+        color: #c4d0c9;
+    }
+
+    /* CARDS */
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .card {
+        width: 280px;
+        min-height: 150px;
+        padding: 25px;
+        background: #131916;
+        border: 1px solid #2f6b4a;
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        border-color: #5fbf8a;
+    }
+
+    .card h3 {
+        color: #8fd4ae;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #7f9488;
+    }
+
+    /* MOBILE DISPLAY */
+    @media (max-width: 900px) {
+        nav {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .home {
+            min-height: auto;
+            padding: 60px 7%;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+        }
+
+        section {
+            padding: 60px 6%;
         }
     }
-    public static void studInfo(String studNum, String studName, String course, String yearLevel)
-    {
-        System.out.println("------------------------------");
-        System.out.println("Student Number       :" + studNum);
-        System.out.println("Student Name         :" + studName);
-        System.out.println("Course               :" + course);
-        System.out.println("Year Level           :" + yearLevel);
-        System.out.println("------------------------------");
- 
-    }
- 
-    public static String getEquiv(double ave, char choice)
-    {
-        String equiv = "";
-        switch (Character.toUpperCase(choice)) {
-            case 'L':
-                if (ave >= 90) {
-                    equiv = "A";
-                } else if (ave >= 83) {
-                        equiv = "B";
-                    }
-                    else if (ave >= 75) {
-                        equiv = "C";
-                    }
-                    else if (ave >= 60) {
-                        equiv = "D";
-                    }
-                    else {
-                        equiv = "F";
-                    }
-                    break;
- 
-            case 'N':
-                if (ave >= 96) {
-                    equiv = "4.00";
-                } else if (ave >= 90) {
-                        equiv = "3.50";
-                    } else if (ave >= 84) {
-                        equiv = "3.00";
-                    } else if (ave >= 77) {
-                        equiv = "2.50";
-                    } else if (ave >= 70) {
-                        equiv = "2.00";
-                    }
-                    else {
-                        equiv = "1.00";
-                    }
-                    break;
- 
-            default:
-            equiv = "Invalid choice";
-                }
-        return equiv;
- 
-                }
-   
-    public static void displayResult(double ave, char choice)
-    {
-      String label;
-      if (Character.toUpperCase(choice) == 'L')  {
-    label = "Letter Grade is";
-    } else {
-        label = "Numeric Grade is";
-    }
- 
-    System.out.println("------------------------------");
-    System.out.printf("%-20s: %.2f%n", "Average is", ave);
-    System.out.printf("%-20s: %s%n", label, getEquiv(ave, choice));
-    System.out.printf("%-20s: %s%n", "Remarks", getRemarks(ave));
-    System.out.println("------------------------------");
-}
-    public static void main(String args[])
-    {
-        double gr1,gr2,gr3;
-        Scanner sc = new Scanner(System.in);
-   
-        System.out.println("------------------------------");
-        System.out.print("Student Number            :");
-        String studNum = sc.nextLine();
-        System.out.print("Student Name              :");
-        String studName = sc.nextLine();
-        System.out.print("Course                    :");
-        String course = sc.nextLine();
-        System.out.print("Year Level                :");
-        String yearLevel = sc.nextLine();
- 
-        studInfo(studNum, studName, course, yearLevel);
- 
-        System.out.println("Enter Grades");
-        System.out.printf("Grade 1                  : ");
-        gr1 = sc.nextDouble();
-        System.out.printf("Grade 2                  : ");
-        gr2 = sc.nextDouble();
-        System.out.printf("Grade 3                  : ");
-        gr3 = sc.nextDouble();
-       
-        System.out.println("------------------------------");
-        System.out.println("Display Letter Grade or Numeric Grade[L|N]?");
-        char choice = sc.next().charAt(0);
- 
-        double average = getAverage(gr1,gr2,gr3);
-        displayResult(average, choice);
-        sc.close();
-    }
-}
- 
+</style>
