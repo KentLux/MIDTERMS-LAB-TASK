@@ -230,7 +230,7 @@ Viva La Vida
             <h3>Laboratory 3</h3>
             <p>My third midterm laboratory activity.</p>
             <br>
-            <a href="StudentGradeMan/StudentGradeMan.java LabTask_3.pdf" target="_blank" class="pdf-link">
+            <a href="StudentGradeMan/StudentGradeMan.java.pdf" target="_blank" class="pdf-link">
                 View PDF
             </a>
         </div>
@@ -256,4 +256,4 @@ Viva La Vida
     </footer>
 
 </body>
-</html
+
