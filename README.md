@@ -228,7 +228,7 @@ Viva La Vida
 
         <div class="card">
             <h3>Laboratory 3</h3>
-            <p>My third midterm laboratory activity.</p>
+            <p>My Labtask 3 laboratory activity.</p>
             <br>
             <a href="StudentGradeMan/StudentGradeMan.java.pdf" target="_blank" class="pdf-link">
                 View PDF
