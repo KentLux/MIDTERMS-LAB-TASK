@@ -230,7 +230,7 @@ Viva La Vida
             <h3>Laboratory 3</h3>
             <p>StudentGradeMan/StudentGradeMan.java</p>
             <br>
-            <a href="StudentGradeMan.java" target="_blank" class="pdf-link">
+            <a href="https://github.com/kentlux/MIDTERMS-LAB-TASK/blob/main/StudentGradeMan.java">View Code</a>
                 View PDF
             </a>
         </div>
