@@ -402,7 +402,7 @@
                     Midterm Programming Laboratory Task 2
                 </p>
 
-                <a href="lab task2 midterms term 2 prog.pdf" target="_blank">
+                <a href="LabTask_2 (1).pdf" target="_blank">
                     View Task 2
                 </a>
             </div>
