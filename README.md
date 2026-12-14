@@ -1,11 +1,12 @@
 
-<!DOCTYPE html>
+
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gopez | My Portfolio</title>
+    <title>Kent Luise Policarpio | My Portfolio</title>
 
     <style>
         * {
@@ -19,6 +20,7 @@
             background: #0a0d0b;
             color: white;
             font-family: Arial, sans-serif;
+            overflow-x: hidden;
         }
 
         /* NAVIGATION */
@@ -26,8 +28,13 @@
             display: flex;
             gap: 25px;
             padding: 20px 5%;
-            position: relative;
+            position: sticky;
+            top: 0;
             z-index: 10;
+            background: rgba(10, 20, 14, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(95, 191, 138, 0.2);
         }
 
         nav a {
@@ -35,10 +42,27 @@
             text-decoration: none;
             font-size: 17px;
             transition: 0.3s;
+            position: relative;
+            padding: 5px 0;
         }
 
         nav a:hover {
             color: #5fbf8a;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #5fbf8a;
+            bottom: -5px;
+            left: 0;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
         }
 
         /* HOME SECTION */
@@ -59,29 +83,35 @@
             font-size: 55px;
             color: #5fbf8a;
             margin-bottom: 15px;
+            text-shadow: 0 0 25px rgba(95, 191, 138, 0.4);
+            animation: floatingGlow 4s ease-in-out infinite;
         }
 
         .hero h2 {
             font-size: 25px;
             margin-bottom: 15px;
+            animation: fadeIn 1.6s ease;
         }
 
         .hero p {
             font-size: 18px;
             line-height: 1.6;
             color: #c4d0c9;
+            animation: fadeIn 2s ease;
         }
 
         /* GENERAL SECTIONS */
         section {
             padding: 80px 8%;
             text-align: center;
+            position: relative;
         }
 
         section h2 {
             font-size: 35px;
             color: #5fbf8a;
             margin-bottom: 25px;
+            text-shadow: 0 0 15px rgba(95, 191, 138, 0.25);
         }
 
         section p {
@@ -101,131 +131,21 @@
 
         .card {
             width: 280px;
-            min-height: 150px;
+            min-height: 170px;
             padding: 25px;
-            background: #131916;
-            border: 1px solid #2f6b4a;
-            border-radius: 15px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-8px);
-            border-color: #5fbf8a;
-        }
-
-        .card h3 {
-            color: #8fd4ae;
-            margin-bottom: 15px;
-        }
-
-        .card p {
-            font-size: 15px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #7f9488;
-        }
-
-        /* MOBILE DISPLAY */
-        @media (max-width: 900px) {
-            nav {
-                justify-content: center;
-                flex-wrap: wrap;
-            }
-
-            .home {
-                min-height: auto;
-                padding: 60px 7%;
-            }
-
-            .hero h1 {
-                font-size: 38px;
-            }
-
-            section {
-                padding: 60px 6%;
-            }
-        }
-
-        /* =================================
-           ADDITIONAL MODERN PORTFOLIO DESIGN
-        ================================= */
-
-        /* Animated background lighting */
-        body {
-            background:
-                radial-gradient(ellipse at 15% 20%, rgba(55, 160, 105, 0.16), transparent 40%),
-                radial-gradient(ellipse at 85% 75%, rgba(40, 120, 80, 0.13), transparent 40%),
-                #0a0d0b;
-            background-attachment: fixed;
-            overflow-x: hidden;
-        }
-
-        /* Navigation glass effect */
-        nav {
-            background: rgba(10, 20, 14, 0.85);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(95, 191, 138, 0.2);
-            position: sticky;
-            top: 0;
-        }
-
-        nav a {
-            position: relative;
-            padding: 5px 0;
-        }
-
-        nav a::after {
-            content: "";
-            position: absolute;
-            width: 0;
-            height: 2px;
-            background: #5fbf8a;
-            bottom: -5px;
-            left: 0;
-            transition: 0.3s;
-        }
-
-        nav a:hover::after {
-            width: 100%;
-        }
-
-        /* Hero glow */
-        .hero h1 {
-            text-shadow: 0 0 25px rgba(95, 191, 138, 0.4);
-            animation: floatingGlow 4s ease-in-out infinite;
-        }
-
-        .hero h2 {
-            animation: fadeIn 1.6s ease;
-        }
-
-        .hero p {
-            animation: fadeIn 2s ease;
-        }
-
-        /* Section heading glow */
-        section h2 {
-            text-shadow: 0 0 15px rgba(95, 191, 138, 0.25);
-        }
-
-        /* Modern glass cards */
-        .card {
-            position: relative;
-            overflow: hidden;
             background: linear-gradient(
                 145deg,
                 rgba(25, 42, 32, 0.95),
                 rgba(13, 22, 17, 0.95)
             );
+            border: 1px solid #2f6b4a;
+            border-radius: 15px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
         }
 
-        /* Moving card highlight */
         .card::before {
             content: "";
             position: absolute;
@@ -252,7 +172,16 @@
             box-shadow: 0 12px 35px rgba(55, 180, 110, 0.18);
         }
 
-        /* Card links */
+        .card h3 {
+            color: #8fd4ae;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 15px;
+        }
+
+        /* CARD LINKS */
         .card a {
             display: inline-block;
             margin-top: 18px;
@@ -271,13 +200,49 @@
             box-shadow: 0 0 20px rgba(95, 191, 138, 0.4);
         }
 
-        /* Footer */
+        /* COMING SOON */
+        .coming-soon {
+            width: 320px;
+            max-width: 100%;
+            margin: 35px auto 0;
+            padding: 45px 25px;
+            background: linear-gradient(
+                145deg,
+                rgba(25, 42, 32, 0.95),
+                rgba(13, 22, 17, 0.95)
+            );
+            border: 1px solid #2f6b4a;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        .coming-soon:hover {
+            transform: translateY(-8px);
+            border-color: #5fbf8a;
+            box-shadow: 0 0 25px rgba(95, 191, 138, 0.2);
+        }
+
+        .coming-soon h3 {
+            color: #8fd4ae;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .coming-soon p {
+            font-size: 16px;
+        }
+
+        /* FOOTER */
         footer {
+            text-align: center;
+            padding: 25px;
+            color: #7f9488;
             border-top: 1px solid rgba(95, 191, 138, 0.2);
             background: rgba(10, 20, 14, 0.7);
         }
 
-        /* Animations */
+        /* ANIMATIONS */
         @keyframes fadeIn {
             from {
                 opacity: 0;
@@ -300,7 +265,27 @@
             }
         }
 
-        /* Extra mobile adjustments */
+        /* MOBILE DISPLAY */
+        @media (max-width: 900px) {
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .home {
+                min-height: auto;
+                padding: 60px 7%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+        }
+
         @media (max-width: 600px) {
             .hero h1 {
                 font-size: 35px;
@@ -339,14 +324,15 @@
         <a href="#learning">Learning</a>
         <a href="#midterm">Midterm Tasks</a>
         <a href="#final">Final Tasks</a>
-        <a href="#labtask4">Lab Task 4</a>
     </nav>
 
     <!-- HOME -->
     <section class="home" id="home">
         <div class="hero">
+
             <h1>Welcome to My Portfolio</h1>
-            <h2>Gopez Khean Aislie S.</h2>
+
+            <h2>Kent Luise Policarpio</h2>
 
             <p>
                 Welcome to my personal programming portfolio.
@@ -354,23 +340,27 @@
                 activities, laboratory tasks, and achievements
                 throughout the semester.
             </p>
+
         </div>
     </section>
 
     <!-- ABOUT ME -->
     <section id="about">
+
         <h2>About Me</h2>
 
         <p>
-            Hello! I am Gopez Khean Aislie S.
+            Hello! I am Kent Luise Policarpio.
             I am a student who enjoys learning new things,
             improving my programming skills, and exploring
             different technologies.
         </p>
+
     </section>
 
     <!-- LEARNING -->
     <section id="learning">
+
         <h2>My Learning Journey</h2>
 
         <p>
@@ -379,87 +369,103 @@
             Each activity helped me improve my problem-solving
             skills and creativity.
         </p>
+
     </section>
 
     <!-- MIDTERM TASKS -->
     <section id="midterm">
+
         <h2>Midterm Laboratory Tasks</h2>
+
+        <p>My completed programming laboratory activities.</p>
 
         <div class="cards">
 
+            <!-- LAB TASK 1 -->
             <div class="card">
                 <h3>Laboratory Task 1</h3>
-                <p>Midterm Programming Laboratory Task 1</p>
+
+                <p>
+                    Midterm Programming Laboratory Task 1
+                </p>
+
                 <a href="Gopez Khean Aislie S_ TERM 2 Prog Lab Task 1.pdf" target="_blank">
                     View Task 1
                 </a>
             </div>
 
+            <!-- LAB TASK 2 -->
             <div class="card">
                 <h3>Laboratory Task 2</h3>
-                <p>Midterm Programming Laboratory Task 2</p>
+
+                <p>
+                    Midterm Programming Laboratory Task 2
+                </p>
+
                 <a href="lab task2 midterms term 2 prog.pdf" target="_blank">
                     View Task 2
                 </a>
             </div>
 
-        </div>
-    </section>
-
-    <!-- FINAL TASKS -->
-    <section id="final">
-        <h2>Final Laboratory Tasks</h2>
-
-        <div class="cards">
-
+            <!-- LAB TASK 3 -->
             <div class="card">
-                <h3>Final Laboratory Task 1</h3>
-                <p>Final Programming Laboratory Activity</p>
-                <a href="#" target="_blank">
-                    View Task
+                <h3>Laboratory Task 3</h3>
+
+                <p>
+                    Midterm Programming Laboratory Task 3
+                </p>
+
+                <a href="LabTask3.pdf" target="_blank">
+                    View Task 3
                 </a>
             </div>
 
-            <div class="card">
-                <h3>Final Laboratory Task 2</h3>
-                <p>Final Programming Laboratory Activity</p>
-                <a href="#" target="_blank">
-                    View Task
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- LABORATORY TASK 4 -->
-    <section id="labtask4">
-        <h2>Laboratory Task 4</h2>
-
-        <p>
-            My Fourth Programming Laboratory Activity
-        </p>
-
-        <div class="cards">
-
+            <!-- LAB TASK 4 -->
             <div class="card">
                 <h3>Laboratory Task 4</h3>
 
                 <p>
-                    Programming Laboratory - Task 4
+                    Midterm Programming Laboratory Task 4
                 </p>
 
-                <a href="Lab Task 4_Kent_Policarpio.pdf" target="_blank">
+                <a href="LabTask4.pdf" target="_blank">
                     View Task 4
                 </a>
             </div>
 
         </div>
+
+    </section>
+
+    <!-- FINAL TASKS -->
+    <section id="final">
+
+        <h2>Final Laboratory Tasks</h2>
+
+        <p>
+            Stay tuned for my upcoming programming laboratory activities.
+        </p>
+
+        <div class="coming-soon">
+
+            <h3>COMING SOON</h3>
+
+            <p>
+                Final Laboratory Tasks will be available here soon.
+                Stay tuned!
+            </p>
+
+        </div>
+
     </section>
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 Gopez | My Programming Portfolio</p>
+        <p>© 2026 Kent Luise Policarpio | My Programming Portfolio</p>
     </footer>
+
+</body>
+</html>
 
 </body>
 </html>
