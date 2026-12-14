@@ -389,7 +389,7 @@
                     Midterm Programming Laboratory Task 1
                 </p>
 
-                <a href="Gopez Khean Aislie S_ TERM 2 Prog Lab Task 1.pdf" target="_blank">
+                <a href="Policarpio- Term 2 - Midterms Lab Task 1.pdf" target="_blank">
                     View Task 1
                 </a>
             </div>
