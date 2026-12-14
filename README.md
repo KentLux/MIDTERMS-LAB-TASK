@@ -415,7 +415,7 @@
                     Midterm Programming Laboratory Task 3
                 </p>
 
-                <a href="LabTask3.pdf" target="_blank">
+                <a href="LabTask 3.pdf" target="_blank">
                     View Task 3
                 </a>
             </div>
