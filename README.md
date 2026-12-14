@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kent Luise Policarpio | My Portfolio</title>
+    <title>Kent Luis T. Policarpio | My Portfolio</title>
 
     <style>
         * {
@@ -350,7 +350,7 @@
         <h2>About Me</h2>
 
         <p>
-            Hello! I am Kent Luise Policarpio.
+            Hello! I am Kent.
             I am a student who enjoys learning new things,
             improving my programming skills, and exploring
             different technologies.
@@ -461,7 +461,7 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 Kent Luise Policarpio | My Programming Portfolio</p>
+        <p>© 2026 Kent Luis T. Policarpio | My Programming Portfolio</p>
     </footer>
 
 </body>
